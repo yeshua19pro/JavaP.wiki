@@ -1,6 +1,6 @@
 # Chess and checkers game ♟️
 
-Welcome to project wiki. Here you will find all the information organized into sections for easy navigation and understanding.
+Welcome to the project wiki. Here you will find all the information organized into sections for easy navigation and understanding.
 
 ---
 
@@ -14,7 +14,7 @@ Welcome to project wiki. Here you will find all the information organized into s
 7. [User manual](User_manual) - A descriptive User’s Manual for a user-friendly experience.
 
 ---
-👾**Authors - TEAM:** 
+👾**Code Authors** 
 - `Miguel Higuita - SCRUM Master.`
 - `Sara Leguizamón - Product Owner.`
 - `Sophia Narváez - Developer.`
