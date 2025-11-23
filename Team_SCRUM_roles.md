@@ -1,4 +1,4 @@
-# Team SCRUM roles
+# Code Authors
 
 <details>
   <summary><strong>SCRUM Master</strong></summary>
