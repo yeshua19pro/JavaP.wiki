@@ -1,16 +1,28 @@
-# Actas de Reunión
+# Team SCRUM roles
 
-- [Acta 01 → 15/10/2025](Actas-de-Reunión#acta-01-15102025)
-- [Acta 02 → 22/10/2025](Actas-de-Reunión#acta-02-22102025)
-- [Acta 03 → 05/11/2025](Actas-de-Reunión#acta-03-05112025)
+<details>
+  <summary><strong>SCRUM Master</strong></summary>
+  
+  Contenido...
+</details>
 
-## Acta 01 — 15/10/2025
-Contenido del acta 1...
+<details>
+  <summary><strong>Product Owner</strong></summary>
+  
+  Contenido...
+</details>
 
-## Acta 02 — 22/10/2025
-Contenido del acta 2...
+<details>
+  <summary><strong>Developer</strong></summary>
+  
+  Contenido...
+</details>
 
-## Acta 03 — 05/11/2025
-Contenido del acta 3...
+<details>
+  <summary><strong>Tester</strong></summary>
+  
+  Contenido...
+</details>
+
 ---
 [Return to Diagrams](Diagrams)  |  [Continue to Sprint retrospective](Sprint_retrospective)
