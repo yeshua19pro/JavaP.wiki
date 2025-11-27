@@ -3,25 +3,25 @@
 <details>
   <summary><strong>SCRUM Master</strong></summary>
   
-  Contenido...
+## ♟ Miguel - SCRUM MASTER
 </details>
 
 <details>
   <summary><strong>Product Owner</strong></summary>
-  
-  Contenido...
+
+## ♙ Product - Owner
 </details>
 
 <details>
   <summary><strong>Developer</strong></summary>
   
-  Contenido...
+## ♟ Sophia - Developer
 </details>
 
 <details>
   <summary><strong>Tester</strong></summary>
   
-# Nancy - Tester
+## ♙ Nancy - Tester
 
 The Tester is commonly known to be in charge of the quality of the product, but it would be more useful to see them as an active member in the construction of the whole system. In this way, the tester’s role is not to check everyone else’s work for bugs when they’re finished, but to be involved in the process as a whole so that the team can avoid bugs to begin with. This involves the following steps:
 
@@ -49,8 +49,8 @@ During the development of the product there will be different types of testing w
 
 - **System Integration Testing:** Once the individual units or components have been tested individually and confirmed to be working, the connectivity and compatibility of the systems must be tested in order to make sure that the product works as a whole and share common parameters etc.
 
-## **Sources:**
-“The Agile Software Tester, Software Testing in the Agile World” by KC Martin, Revision 7 June 2021
+**Sources:**
+`“The Agile Software Tester, Software Testing in the Agile World” by KC Martin, Revision 7 June 2021`
 https://www.scrum.org/resources/blog/role-professional-tester-agile-world
 
 </details>
