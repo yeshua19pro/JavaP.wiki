@@ -1,9 +1,9 @@
-# Code Authors ♙
+# Code Authors ⚜︎
 
 <details>
   <summary><strong>SCRUM Master</strong></summary>
   
-## ♟ Miguel - SCRUM MASTER
+## ♖ Miguel - SCRUM MASTER
 </details>
 
 <details>
@@ -15,7 +15,7 @@
 <details>
   <summary><strong>Developer</strong></summary>
   
-## ♟ Sophia - Developer
+## ♖ Sophia - Developer
 </details>
 
 <details>
