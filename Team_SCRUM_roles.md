@@ -1,4 +1,4 @@
-# Code Authors
+# Code Authors ♙
 
 <details>
   <summary><strong>SCRUM Master</strong></summary>
@@ -21,7 +21,38 @@
 <details>
   <summary><strong>Tester</strong></summary>
   
-  Contenido...
+# Nancy - Tester
+
+The Tester is commonly known to be in charge of the quality of the product, but it would be more useful to see them as an active member in the construction of the whole system. In this way, the tester’s role is not to check everyone else’s work for bugs when they’re finished, but to be involved in the process as a whole so that the team can avoid bugs to begin with. This involves the following steps:
+
+- **Requirement gathering:** making sure that all the members of the team know what is asked of them at a given time and they know how their work will be tested.
+
+- Making sure the parameters of each person are clear, how failure and success is defined, how exceptions in their work will be handled and steps that must be followed if the results fall short.
+
+- In regards to the developers work, periodic testing in the progress as well as feedback on the quality should be pursued consistently.
+
+- Before the project is deployed, there should be tests in place to make sure the product not only works but is stable enough that if different areas of the product need to me modified, it still works as a cohesive whole. 
+
+Identifying failures during testing can be perceived as criticism of the programmer themselves and this dynamic should be actively worked against by exercising good interpersonal skills and striving for constructive communication. Feedback is not to be taken personally, for all members strive towards the same goal. Collaboration vs. any sort of up-down approach is key, and confirming that everyone is of the same understanding will help in this endeavor. 
+
+During the development of the product there will be different types of testing which include but are not limited to the following methods:
+
+- **Black box Testing:** where the Tester will bring in an unrelated person to test the product. This individual will have zero understanding of the code and product and will have the minimum understanding required of how the product works while still being able to use it. This specific testing will only take place once the product is considered ready to be deployed by the team as a whole.
+
+- **Ad-hoc Testing:** informal testing carried out by the Tester with the attempt to break the software at the level it is tested at. It takes into account how the product is supposed to work in order to find and correct any potential defects before they accumulate down the line. This will be the most common type of testing.
+
+- **Bottom-up Integration Testing:** in this approach the testing cycle will start with smaller pieces or subsystem of the whole software and gradually build its way up to the entire software system. Its purpose is to verify the product works at different levels, as well as optimize its performance and reliability by combing through the product through small details all the way to the whole system. 
+
+- **Exploratory Testing:** this is an informal type of testing that will be carried out through the process of Questions and Answers (Q&A) where the person in charge of x process will help the tester understand the software while at the same time looking for errors that may seem non-obvious to the developer themself because they have been so involved in the process. This will be a one-on-one process and will likely need repeating over the development process. Other persons involved in the project can also be invited to do this kind of test as it will help the team members understand each other and the stage at which their own work is at. Of course, this should be exercised with caution and respectful curiosity since all the developers are independent in this collaborative work.
+
+- **Fuzz Testing:** testing with unexpected or random inputs. The software is monitored for failures or error messages due to input errors.
+
+- **System Integration Testing:** Once the individual units or components have been tested individually and confirmed to be working, the connectivity and compatibility of the systems must be tested in order to make sure that the product works as a whole and share common parameters etc.
+
+## **Sources:**
+“The Agile Software Tester, Software Testing in the Agile World” by KC Martin, Revision 7 June 2021
+https://www.scrum.org/resources/blog/role-professional-tester-agile-world
+
 </details>
 
 ---
