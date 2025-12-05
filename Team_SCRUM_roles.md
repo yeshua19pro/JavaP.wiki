@@ -4,6 +4,31 @@
   <summary><strong>SCRUM Master</strong></summary>
   
 ## ♖ Miguel - SCRUM MASTER
+
+The Scrum Master is responsible for ensuring that the Scrum framework is properly understood, implemented, and continuously improved within the team and across the organization The role focuses on facilitation, coaching, and removing obstacles, enabling the team to work efficiently and deliver high-quality results
+
+The Scrum Master acts as a servant leader, fostering self-organization, accountability, and collaboration within the Scrum Team Rather than managing the team or the product, the Scrum Master supports the team by creating an environment where transparency, continuous improvement, and high performance can thrive
+
+At the organizational level, the Scrum Master promotes agile principles and practices, helping stakeholders and leaders adopt an agile mindset and improve how they interact with Scrum Teams The Scrum Master ensures healthy communication between all parties involved and supports sustainable delivery
+
+**Focus:**
+- Enable the Scrum Team to operate at its highest level of effectiveness through facilitation, impediment removal, and continuous improvement
+
+**Key Responsibilities:**
+
+- Ensure Scrum is understood and applied according to the Scrum Guide
+- Facilitate all Scrum events and ensure they are productive and time-boxed
+- Identify, remove, and escalate impediments that block team progress
+- Coach the team in self-management, collaboration, and continuous improvement
+- Protect the team from external disruptions and scope changes during the Sprint
+- Support the Product Owner in backlog refinement and stakeholder collaboration
+- Promote transparency through effective use of Scrum artifacts
+- Foster a culture of accountability, trust, and open communication
+- Guide the organization in adopting agile thinking and Scrum practices
+- Encourage data-driven improvement using agile metrics and feedback
+
+**Sources** `What is a scrum master? Their role & responsibilities` by Rehkopf
+https://www.atlassian.com/agile/scrum/scrum-master?
 </details>
 
 <details>
