@@ -1,4 +1,4 @@
 # System overview
 
 ---
-[Return to Home](Home)  |  [Continue to game desing](Game_design)
+[Return to Home](Home)  |  [Continue to Installation](Installation)
