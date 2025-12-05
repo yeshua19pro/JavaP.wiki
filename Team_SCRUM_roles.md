@@ -92,4 +92,4 @@ https://www.scrum.org/resources/blog/role-professional-tester-agile-world
 </details>
 
 ---
-[Return to Diagrams](Diagrams)  |  [Continue to Sprint retrospective](Sprint_retrospective)
+[Return to Troubleshooting](Troubleshooting)  |  [Continue to Sprint retrospective](Sprint_retrospective)
