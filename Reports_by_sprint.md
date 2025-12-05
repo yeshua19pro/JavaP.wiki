@@ -1,5 +1,5 @@
 # Progress Report
-
+Sprints divide the project into short, manageable stages, ensuring steady and organized progress in the development of the system.
 
 ---
 ## ♕ Sprint 1 - Project Setup & Planning
