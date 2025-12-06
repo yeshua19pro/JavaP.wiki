@@ -77,7 +77,26 @@ https://www.pmi.org/disciplined-agile/product-owner
   <summary><strong>Developer</strong></summary>
   
 ## ♖ Sophia - Developer
+
+The developer role is responsible for working with other members of the team to build potentially releasable features in every iteration.
+The developer role collaborates with technical roles and business roles on the team. Technical roles include testers, UX designers, and database developers. Team business role(s) include product owner or alternatively business lead, business subject matter experts or business analysts. The developer may also on occasion work with higher-level technical roles such as program architect or system architect, as needed to ensure the team-level products are compatible with the overall system.
+The developer has primary responsibility on the team for evaluating requirements for technical characteristics like implementability, modifiability, or extensibility. As needed, the developer role will work with the primary business role (ideally the product owner) to find a way to clarify the requirement so it both accomplishes its intended business purpose, and also allows for a suitable technical solution. A developer will (along with the other team roles) assist with writing acceptance test cases as appropriate. 
+The developer role works with the other roles to create optimal feature- and story-level design solutions. The developer works with the team to ensure that the results of developing all stories will meet all functional and acceptance tests.
+The developer also helps the team resolve impediments, getting help from inside and outside the team as needed.
+
+**Focus:**
+The developer role focuses on working with other members of the team to build potentially releasable features in each iteration. The developer collaborates with business analysts and testers on stories and tasks, ensuring that the results meet all functional and acceptance tests. The developer also helps the team resolve impediments, getting help as needed.
+
+**Responsibilities:**
+Here is a quick overview of the team’s responsibilities.
+- The team drives the product from a tactical perspective. It is autonomous and self-organizing and is accountable to the product owner for committing to and delivering product increments in each iteration.
+- The team works in parallel with all appropriate stakeholders to estimate the size of backlog items, make design and implementation decisions, and transform stories into high quality software solutions.
+- Working with the team lead, the team tracks its own progress, raises awareness for impediments, and devises options to maintain forward progress. The team is responsible for establishing processes and standards, continuously improving them, and then following those processes and standards.
+
+**Sources:** `The Developer, Developer Role in Disciplined Agile” by PMI` https://www.pmi.org/disciplined-agile/developer
+
 </details>
+
 
 <details>
   <summary><strong>Tester</strong></summary>
