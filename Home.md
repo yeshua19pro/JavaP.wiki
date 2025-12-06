@@ -9,10 +9,9 @@ Welcome to the project wiki. Here you will find all the information organized in
 ### 1. User Documentation
 
 - [Introduction](Introduction) - Project summary, objectives and main features.
-- [Installation](Installation) - Steps to follow and considerations
-- [How to play](How_to_play) - 
-- [Commands reference](Commands_reference) - 
-- [Troubleshooting](Troubleshooting) - 
+- [Installation](Installation) - Steps to follow and considerations.
+- [How to play](How_to_play) - Commands reference.
+- [Troubleshooting](Troubleshooting) - Q&A.
 
 ### 2. Team & Project
 
