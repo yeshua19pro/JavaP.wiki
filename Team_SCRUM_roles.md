@@ -27,7 +27,7 @@ At the organizational level, the Scrum Master promotes agile principles and prac
 - Guide the organization in adopting agile thinking and Scrum practices
 - Encourage data-driven improvement using agile metrics and feedback
 
-**Sources** `What is a scrum master? Their role & responsibilities` by Rehkopf
+**Sources:** `What is a scrum master? Their role & responsibilities` by Rehkopf
 https://www.atlassian.com/agile/scrum/scrum-master?
 </details>
 
