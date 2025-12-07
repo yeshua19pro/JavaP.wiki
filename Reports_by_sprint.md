@@ -141,11 +141,10 @@ Sprints divide the project into short, manageable stages, ensuring steady and or
 - Ordering sprints and user stories
 - Guiding the tester through the process
 - Meeting scheduling and control
-
-**PENDING TASKS**
 - Final validation of advanced rules
 - Full documentation review
 - Final integration testing
+
 
 **ISSUES**
 - High documentation workload.
