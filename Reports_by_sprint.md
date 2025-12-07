@@ -158,4 +158,4 @@ Sprints divide the project into short, manageable stages, ensuring steady and or
 
 ---
 
-[Return to Sprint retrospective](Sprint_retrospective)  |  [3. Design & Architecture - Continue to diagram](diagram)
+[Return to Sprint retrospective](Sprint_retrospective)  |  [3. Design & Architecture - Continue to Diagram](Diagram)
