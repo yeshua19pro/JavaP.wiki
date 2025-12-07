@@ -8,7 +8,7 @@ Steps to follow in order to use the program.
 - A computer with a supported operating system (Windows, macOS, or Linux).
 - Java Development Kit (JDK) version 17 or higher installed.
 - A development environment with a Java IDE installed (such as IntelliJ IDEA, Eclipse, or NetBeans).
--Internet access to synchronize changes with the remote repository and access the project documentation.
+- Internet access to synchronize changes with the remote repository and access the project documentation.
 - Access to testing tools or environments for manual validation.
 
 ## Steps
