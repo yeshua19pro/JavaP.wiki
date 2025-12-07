@@ -26,7 +26,7 @@ The game mechanics will vary depending on which of the two games the users decid
 
 
 ## ✘ Limitations in the game and the program
-### The game
+### ☆ The game
 **In chess:**
 - Castling could not be implemented
 - En passant could not be implemented
@@ -37,7 +37,7 @@ The game mechanics will vary depending on which of the two games the users decid
 - It does not detect when a player runs out of moves; it has to go through manual verification
 - It does not allow multiple pieces to be captured per turn.
 
-### The program
+### ★ The program
 The program must stay within the following limits in order to function correctly: 
 
 - The pieces must stay inside the boundaries of the board at all times. The program will not allow a piece to have a destination cell that is not within the range of a-h column, 1-8 row.
