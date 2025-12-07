@@ -5,4 +5,4 @@ In this section, we will examine the logic behind the programming of both games.
 | --|
 
 ---
-[Return to Game design](Game_design)  |  [Return to Home](Home)
+[Return to Reports by sprint](Reports_by_sprint)  |  [Return to Home](Home)
