@@ -4,11 +4,13 @@ Once you initiate the program, you will be greeted by a menu that allows you to 
 
 > For example, in Chess, if you enter a1 you will have chosen a Rook. 
 
-<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/f99ac89f-dffd-4ed1-9f86-2e351d755e09" />
+| <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/f99ac89f-dffd-4ed1-9f86-2e351d755e09" /> |
+| ------- |
 
 > Next, the program will ask you to enter the cell number where you want the piece to go. Following the Rook example, since this piece is only allowed to move forward, backwards, and to the sides, the cell you chose must be either on the same column in regards to the letter, or on the same row in regards to the row in regards to the number.
 
-<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/3e478831-949c-4d86-8723-7a648c8f7295" />
+| <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/3e478831-949c-4d86-8723-7a648c8f7295" /> |
+| ------- |
 
 > 
 
@@ -54,7 +56,8 @@ In Chess White always goes first. For the first move the only available pieces t
 - Enter the number cell you wish to move the piece:
 `f6`
 
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/f6d3edb4-3485-4336-aced-ff106deee832" />
+| <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/f6d3edb4-3485-4336-aced-ff106deee832" /> |
+| ------- |
 
 </details>
 
@@ -69,11 +72,13 @@ In this game all the pieces are placed on the dark squares of the first three ro
 ###  Rules implemented
 Traditionally Black moves first but in this program White moves first advancing their piece in the next available vacant square and then Black does the same.
 
-<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/17490668-58dd-4b1c-b03b-8be0bbd8db20" />
+| <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/17490668-58dd-4b1c-b03b-8be0bbd8db20" /> |
+| ------- |
 
 > This continues alternating turns until a piece is met with an enemy piece which can be captured and removed by jumping over it if the next square behind the opposing piece (diagonally) is empty. Multiple jumps are allowed if there are enough available vacant spots to allow it.
 
-<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/df844041-8b21-40ce-b21b-988fdd3f2f0c" />
+| <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/df844041-8b21-40ce-b21b-988fdd3f2f0c" /> |
+| ------- |
 
 > The game continues alternating turns until all the pieces are captured. Whoever captures the largest amount of enemy pieces wins.
 
@@ -88,11 +93,12 @@ Traditionally Black moves first but in this program White moves first advancing 
 - Enter the number cell you wish to move the piece:
 `f4`
 
+|<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/004f0939-8923-479c-aac4-144e5fb24777" /> |
+| ------- |
 
 </details>
 
 ---
 
-# General rules applicable to both games
 ---
 [Return to Installation](Installation)  | [Continue to Troubleshooting](Troubleshooting)
