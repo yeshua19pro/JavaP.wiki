@@ -328,6 +328,7 @@ With the following agenda:
 |Sophia| 	Developer	| <img width="200" height="80" alt="D" src="https://github.com/user-attachments/assets/47d94d07-eab8-434e-9480-3f041d1be6bc" /> |
 |Nancy| 	Tester	| <img width="200" height="100" alt="T" src="https://github.com/user-attachments/assets/e4f2f646-1424-4f37-8ac4-bb9e8c2afaa6" />|
  
+</details>
 
 ---
 
