@@ -9,11 +9,13 @@ If the users decide to play Checkers, the corresponding board will be displayed 
 ## ♯ Main Features
 Both games will be played on a chessboard consisting of a grid with the traditional black and white squares.
 
-<img width="370" height="244" alt="image" src="https://github.com/user-attachments/assets/d2e1508a-5eff-4ba4-91cf-3f334c73ae48" />
+|<img width="370" height="244" alt="image" src="https://github.com/user-attachments/assets/d2e1508a-5eff-4ba4-91cf-3f334c73ae48" />|
+|--|
 
 The board acts as a grid where the vertical columns correspond to the letters a - h. The horizontal rows are numbered 1 - 8. In this way, each square has a specific coordinate, like g5. It allows two users to play using algebraic notation for input to choose which pieces are moved and where.
 
-<img width="370" height="344" alt="image" src="https://github.com/user-attachments/assets/51ebe9f5-6571-4069-b1ad-bf40ce903d6a" />
+|<img width="370" height="344" alt="image" src="https://github.com/user-attachments/assets/51ebe9f5-6571-4069-b1ad-bf40ce903d6a" />|
+|--|
 
 The game mechanics will vary depending on which of the two games the users decide to play:
 1. **Chess**
