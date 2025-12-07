@@ -99,6 +99,4 @@ Traditionally Black moves first but in this program White moves first advancing 
 </details>
 
 ---
-
----
 [Return to Installation](Installation)  | [Continue to Troubleshooting](Troubleshooting)
