@@ -21,7 +21,6 @@ Welcome to the project wiki. Here you will find all the information organized in
 
 ### 3. Design & Architecture
 
-- [Game design](Game_design) - Implemented rules, the game board as a matrix, and general descriptions.
 - [Diagrams](Diagrams) - Flowchart and class diagram.
 
 
