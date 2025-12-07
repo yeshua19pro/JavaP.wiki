@@ -25,8 +25,30 @@ The game mechanics will vary depending on which of the two games the users decid
 > If the users decide to play Checkers, the black and white board will display the pieces that correspond to the game. That is, Men, at least until it acquires the status of King or Dame. The players take turns moving their pieces in the same algebraic notation, except that unlike Chess where the game ends once the King is captured, in Checkers the winner is the person that has captured the greatest amount of the enemy pieces. However, a stalemate or draw can also happen if both players have an equal amount of enemy pieces and cannot force a win.
 
 
-## ✘ Limitations
+## ✘ Limitations in the game and the program
+### The game
+**In chess:**
+- Castling could not be implemented
+- En passant could not be implemented
+- Promoting a pawn could not be implemented
+- Automatic checkmate is not detected; it goes through manual verification
+
+**In checkers:**
+- It does not detect when a player runs out of moves; it has to go through manual verification
+- It does not allow multiple pieces to be captured per turn.
+
+### The program
+The program must stay within the following limits in order to function correctly: 
+
+- The pieces must stay inside the boundaries of the board at all times. The program will not allow a piece to have a destination cell that is not within the range of a-h column, 1-8 row.
+- The pieces are only allowed to move according to their valid movement patterns. For example, a Rook can move forward, backwards and to the sides but not diagonally.  The program will not allow a piece to move to a destination cell that falls out of its designated path. 
+- Both Chess and Checkers must abide by the gameplay rules that traditionally belong to them. 
+- In Chess the program can detect when the next move could lead to a checkmate and will ask the user if the checkmate takes place or not. If the user. replies No the game will continue until the same condition presents itself and the user answers Yes. This will allow the program to finalize the game.
+
 ## ★ Prerequisites
+
+- Know how to use chess notation.
+- Know the basic movements of the pieces in both chess and checkers.
 
 ---
 [Return to Home](Home)  |  [Continue to Installation](Installation)
