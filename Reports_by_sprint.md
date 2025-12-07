@@ -115,7 +115,7 @@ Sprints divide the project into short, manageable stages, ensuring steady and or
 ---
 ## ♘ Sprint 4 - Finalization, Polish & Documentation
 
-- **Status:** 14% completed.
+- **Status:** 100% completed.
 - **Sprint Goal:** Finalize the project, polish the experience, and complete all documentation.
 
 <details>
