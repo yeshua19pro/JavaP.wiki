@@ -34,7 +34,7 @@ https://www.atlassian.com/agile/scrum/scrum-master?
 <details>
   <summary><strong>Product Owner</strong></summary>
 
-## ♙ Product - Owner
+## ♙ Sara - Product Owner
 
 The product owner is the pivotal role in enabling the seamless flow of development from value to product.
 The product owner is the person who connects two key functions and associated groups of people: the ones who identify what value is needed (the business) and the ones who determine how and implement it (development team).
